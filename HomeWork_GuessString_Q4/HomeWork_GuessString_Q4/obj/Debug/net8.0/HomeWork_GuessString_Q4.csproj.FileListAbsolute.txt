@@ -1,0 +1,14 @@
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\bin\Debug\net8.0\HomeWork_GuessString_Q4.exe
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\bin\Debug\net8.0\HomeWork_GuessString_Q4.deps.json
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\bin\Debug\net8.0\HomeWork_GuessString_Q4.runtimeconfig.json
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\bin\Debug\net8.0\HomeWork_GuessString_Q4.dll
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\bin\Debug\net8.0\HomeWork_GuessString_Q4.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\HomeWork_GuessString_Q4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\HomeWork_GuessString_Q4.AssemblyInfoInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\HomeWork_GuessString_Q4.AssemblyInfo.cs
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\HomeWork_GuessString_Q4.csproj.CoreCompileInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\HomeWork_GuessString_Q4.dll
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\refint\HomeWork_GuessString_Q4.dll
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\HomeWork_GuessString_Q4.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\HomeWork_GuessString_Q4.genruntimeconfig.cache
+D:\Initial first App-MahdiAghasi\HomeWork_GuessString_Q4\HomeWork_GuessString_Q4\obj\Debug\net8.0\ref\HomeWork_GuessString_Q4.dll

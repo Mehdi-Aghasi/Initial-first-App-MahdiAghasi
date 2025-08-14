@@ -1,0 +1,14 @@
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\bin\Debug\net8.0\HomeWork_Convert_Q2.exe
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\bin\Debug\net8.0\HomeWork_Convert_Q2.deps.json
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\bin\Debug\net8.0\HomeWork_Convert_Q2.runtimeconfig.json
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\bin\Debug\net8.0\HomeWork_Convert_Q2.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\bin\Debug\net8.0\HomeWork_Convert_Q2.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\HomeWork_Convert_Q2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\HomeWork_Convert_Q2.AssemblyInfoInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\HomeWork_Convert_Q2.AssemblyInfo.cs
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\HomeWork_Convert_Q2.csproj.CoreCompileInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\HomeWork_Convert_Q2.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\refint\HomeWork_Convert_Q2.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\HomeWork_Convert_Q2.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\HomeWork_Convert_Q2.genruntimeconfig.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Convert_Q2\HomeWork_Convert_Q2\obj\Debug\net8.0\ref\HomeWork_Convert_Q2.dll

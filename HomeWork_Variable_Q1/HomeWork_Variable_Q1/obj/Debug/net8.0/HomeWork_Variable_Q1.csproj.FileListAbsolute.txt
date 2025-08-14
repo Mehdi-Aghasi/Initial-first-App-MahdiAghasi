@@ -1,0 +1,14 @@
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\bin\Debug\net8.0\HomeWork_Variable_Q1.exe
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\bin\Debug\net8.0\HomeWork_Variable_Q1.deps.json
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\bin\Debug\net8.0\HomeWork_Variable_Q1.runtimeconfig.json
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\bin\Debug\net8.0\HomeWork_Variable_Q1.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\bin\Debug\net8.0\HomeWork_Variable_Q1.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\HomeWork_Variable_Q1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\HomeWork_Variable_Q1.AssemblyInfoInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\HomeWork_Variable_Q1.AssemblyInfo.cs
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\HomeWork_Variable_Q1.csproj.CoreCompileInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\HomeWork_Variable_Q1.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\refint\HomeWork_Variable_Q1.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\HomeWork_Variable_Q1.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\HomeWork_Variable_Q1.genruntimeconfig.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Variable_Q1\HomeWork_Variable_Q1\obj\Debug\net8.0\ref\HomeWork_Variable_Q1.dll

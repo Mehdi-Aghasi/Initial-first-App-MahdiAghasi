@@ -1,0 +1,14 @@
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\bin\Debug\net8.0\HomeWork_Loop_Q3.exe
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\bin\Debug\net8.0\HomeWork_Loop_Q3.deps.json
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\bin\Debug\net8.0\HomeWork_Loop_Q3.runtimeconfig.json
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\bin\Debug\net8.0\HomeWork_Loop_Q3.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\bin\Debug\net8.0\HomeWork_Loop_Q3.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\HomeWork_Loop_Q3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\HomeWork_Loop_Q3.AssemblyInfoInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\HomeWork_Loop_Q3.AssemblyInfo.cs
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\HomeWork_Loop_Q3.csproj.CoreCompileInputs.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\HomeWork_Loop_Q3.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\refint\HomeWork_Loop_Q3.dll
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\HomeWork_Loop_Q3.pdb
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\HomeWork_Loop_Q3.genruntimeconfig.cache
+D:\Initial first App-MahdiAghasi\HomeWork_Loop_Q3\HomeWork_Loop_Q3\obj\Debug\net8.0\ref\HomeWork_Loop_Q3.dll
